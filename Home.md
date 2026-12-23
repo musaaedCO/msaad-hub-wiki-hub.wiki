@@ -12,3 +12,4 @@
 - [مساعد الإمارات](msaad-uae) — [https://musaaed.com/ae/](https://musaaed.com/ae/)
 - [صفحة تصميم المطابخ](sfhh-design-mtabkh) — [https://musaaed.com/ae/kitchen-design-installation/](https://musaaed.com/ae/kitchen-design-installation/)
 - [دليل الخدمة على موقع مساعد](guide-service-website-msaad) — [https://musaaed.com/ae/pest-control/](https://musaaed.com/ae/pest-control/)
+- [خدمات مساعد في دبي](services-msaad-dubai) — [https://musaaed.com/ae/dubai/](https://musaaed.com/ae/dubai/)
