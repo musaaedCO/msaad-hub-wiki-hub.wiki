@@ -7,3 +7,4 @@
 - [تفاصيل تنظيف مداخن المطاعم](tfasyl-cleaning-mdakhn-mtaam)
 - [خدمات السباكة لدى مساعد](services-plumbing-msaad)
 - [musaaed.com/sa/insulation](musaaed-com-sa-insulation)
+- [خدمات مساعد في الرياض](services-msaad-riyadh)
