@@ -2,3 +2,4 @@
 - [الرئيسية](Home)
 - [مساعد](msaad)
 - [مساعد السعودية](msaad-saudi)
+- [صفحة كشف التسربات في مساعد](sfhh-leak-detection-msaad)

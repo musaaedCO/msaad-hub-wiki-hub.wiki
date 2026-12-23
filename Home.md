@@ -3,3 +3,4 @@
 ## فهرس الخدمات والأدلة
 - [مساعد](msaad) — [https://musaaed.com/](https://musaaed.com/)
 - [مساعد السعودية](msaad-saudi) — [https://musaaed.com/sa/](https://musaaed.com/sa/)
+- [صفحة كشف التسربات في مساعد](sfhh-leak-detection-msaad) — [https://musaaed.com/sa/water-leak-detection/](https://musaaed.com/sa/water-leak-detection/)
