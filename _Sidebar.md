@@ -4,3 +4,4 @@
 - [مساعد السعودية](msaad-saudi)
 - [صفحة كشف التسربات في مساعد](sfhh-leak-detection-msaad)
 - [خدمة صيانة المكيفات من مساعد](service-ac-repair-msaad)
+- [تفاصيل تنظيف مداخن المطاعم](tfasyl-cleaning-mdakhn-mtaam)
