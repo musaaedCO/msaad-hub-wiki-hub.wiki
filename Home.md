@@ -2,3 +2,4 @@
 
 ## فهرس الخدمات والأدلة
 - [مساعد](msaad) — [https://musaaed.com/](https://musaaed.com/)
+- [مساعد السعودية](msaad-saudi) — [https://musaaed.com/sa/](https://musaaed.com/sa/)
