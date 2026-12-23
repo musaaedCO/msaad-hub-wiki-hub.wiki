@@ -9,3 +9,4 @@
 - [خدمات السباكة لدى مساعد](services-plumbing-msaad) — [https://musaaed.com/sa/plumbing/](https://musaaed.com/sa/plumbing/)
 - [musaaed.com/sa/insulation](musaaed-com-sa-insulation) — [https://musaaed.com/sa/insulation/](https://musaaed.com/sa/insulation/)
 - [خدمات مساعد في الرياض](services-msaad-riyadh) — [https://musaaed.com/sa/riyadh/](https://musaaed.com/sa/riyadh/)
+- [مساعد الإمارات](msaad-uae) — [https://musaaed.com/ae/](https://musaaed.com/ae/)
